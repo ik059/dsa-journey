@@ -7,9 +7,14 @@ class Solution:
         #             return [i,j]
 
         #O(n)
-        for i in range(len(nums)):
-            needed = target - nums[i]
-            if needed in nums and nums.index(needed) != i:
-                return [i,nums.index(needed)]
+        seen = {}
+        for i,f in enumerate(nums):
+            needed = target - f
+            if needed in seen:
+                return [seen[needed], i]
+            seen[f] = i
+        return []
+
+            
 
         
