@@ -18,4 +18,3 @@ class Solution:
                 t_count[t[i]] = 1
         anagram = s_count == t_count
         return anagram
-        
