@@ -14,4 +14,3 @@ class Solution:
                 return [seen[needed], i]
             seen[f] = i
         return []
-        

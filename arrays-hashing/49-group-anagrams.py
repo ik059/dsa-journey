@@ -9,6 +9,3 @@ class Solution:
             group[text].append(strs[i])
         print(group)
         return list(group.values())
-        
-
-print(Solution().groupAnagramsvtwo(["eat", "tea", "tan", "ate", "nat", "bat"]))
