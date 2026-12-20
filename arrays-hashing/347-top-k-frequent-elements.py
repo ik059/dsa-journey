@@ -28,5 +28,3 @@ class Solution:
             
             if len(result) == k:
                 return result
-            
-        
