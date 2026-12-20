@@ -23,6 +23,6 @@ class Solution:
         for i in range(len(nums) - 1, -1, -1):
             results[i] = results[i] * right
             right = right * nums[i]
-        print(results)
+        return results
 
 Solution().productExceptSelf([1,2,3,4])
